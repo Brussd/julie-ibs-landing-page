@@ -63,9 +63,6 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #1579AC; outline-off
 .hero-b .text { max-width: 540px; gap: 20px; }
 .hero-b h1 { font-size: clamp(33px, 3.8vw, 46px); color: #FFFFFF; }
 .hero-b .text p { color: #D5E2EF; }
-.meet { display: inline-flex; align-items: center; gap: 12px; margin-top: 6px; padding: 6px 20px 6px 6px; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; background: rgba(255,255,255,.1); color: #FFFFFF; }
-.meet img { width: 48px; height: 48px; border-radius: 999px; object-fit: cover; background: #EEF4F9; }
-.meet small { color: #D5E2EF; }
 .aims { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: -48px 40px 0; }
 .aims a { display: flex; align-items: center; gap: 14px; min-height: 96px; box-sizing: border-box; padding: 20px; background: #FFFFFF; border-radius: 16px; border-bottom: 5px solid #9AD66A; box-shadow: 0 18px 44px rgba(27,47,82,.18); }
 .aims i { margin-left: auto; font-style: normal; color: #1579AC; }
@@ -190,7 +187,6 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #1579AC; outline-off
   .btn-navy:hover { background: #2C4A7C; }
   .btn-green:hover { background: #B4E58A; }
   .btn-ghost:hover { border-color: #1579AC; }
-  .meet:hover { background: rgba(255,255,255,.18); }
   .aims a:hover b { color: #0E5F8A; }
   .btn-clear:hover { background: rgba(255,255,255,.12); }
   .li-link:hover, .header-phone:hover { color: #0E5F8A; }
